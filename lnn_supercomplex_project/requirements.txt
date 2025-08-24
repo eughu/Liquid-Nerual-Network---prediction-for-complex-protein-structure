@@ -1,0 +1,8 @@
+numpy
+pandas
+biopython
+torch
+scikit-learn
+matplotlib
+seaborn
+requests
